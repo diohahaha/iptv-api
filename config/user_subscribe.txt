@@ -1,0 +1,6 @@
+https://raw.githubusercontent.com/Guovin/iptv-database/master/result.txt
+https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
+https://iptv-org.github.io/iptv/countries/cn.m3u
+https://yonsm.github.io/IPTV/lists.txt
+https://live.zbds.top/tv/iptv4.m3u
